@@ -1,4 +1,5 @@
 \section{Why choosing settings adaptively cannot save a reading}\label{sec:adaptive}
+\ReaderPartOf{thm:settings}%
 
 We prove the lower bound in Theorem~\ref{thm:settings} for every
 $n\ge2$. Fix a box containing a relative neighborhood of zero.
@@ -25,7 +26,7 @@ setting into an integral on a single compact interval. Zeros of
 the interpolation error will replace the unknown settings by nodes
 in that interval.
 
-\subsection{Interpolation from integral data}
+\subsection{Interpolation from integral data}\label{sec:8.1}
 
 Fix $\nu>0$ and write
 \[
@@ -33,7 +34,7 @@ Fix $\nu>0$ and write
  \mathcal A_z g=\int_0^\infty \frac{e^{-zt}}{1+2\nu t}\,g(q(t))\,dt
  \quad(z>0).
 \]
-\begin{lemma}\label{lem:adaptive-interpolation}
+\begin{lemma}[Interpolation bound uniform in the settings]\label{lem:adaptive-interpolation}\uses{sec:8.1}
 Take integers $p\ge1$ and $0\le k\le p$ and any $p-k$ distinct
 positive settings. For a real $g\in C^p[0,Q_*]$ with $g(0)=0$,
 there is a unique polynomial $\Pi g$ of degree at most $p$
@@ -81,7 +82,7 @@ Taylor expansion when $g=\Pi g$.
 The estimate controls interpolation of a smooth function. It gives
 no uniform control over independent errors in closely spaced readings.
 
-\subsection{One fixed input for all lists}
+\subsection{One fixed input for all lists}\label{sec:8.2}
 
 Set $p=n+2$. Take two distinct regular fits with common moment
 vector $\mu=(m_1,\ldots,m_p)$ from Theorem~\ref{thm:fold}.
@@ -145,9 +146,9 @@ $\rho$ once so that $\xi\mapsto\mu-e_\rho(\xi)$ maps the closed ball
 into itself and is a contraction. Its fixed point gives the required
 second fit for the list. After modification its distance from
 $\theta_A$ is at least $\rho$ times the original distance from the
-first fit to the compact chart. This proves the uniform separation.
+first fit to the compact chart. This proves the uniform separation.\proves{thm:settings}\uses{thm:main, thm:fold, eq:projection, sec:2, eq:functional, eq:gap, lem:smooth-transfer, eq:setting-expansion, eq:frequency-comparison, eq:laplace-comparison, lem:adaptive-interpolation, eq:adaptive-smoothing}
 
-\subsection{Any distinct settings after sufficient attenuation}
+\subsection{Any distinct settings after sufficient attenuation}\label{sec:8.3}
 
 For $2\le n\le7$ the same interpolation estimate has a converse
 on the modified family. Fix $\nu>0$ and let the original models

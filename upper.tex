@@ -1,4 +1,6 @@
 \section{Testing the difference of two walks}\label{sec:upper}
+\ReaderPartOf{thm:main}%
+\ReaderFocus{sec:4.1}%
 We prove Theorem~\ref{thm:main}. The key is to match the sign
 of the difference of two counting functions while choosing the
 sign of the noise contribution independently.
@@ -26,7 +28,8 @@ through degree $n+1$, with coefficient one-norm. Indeed the term
 for $k=2j$ uses $t^{j+1}-(t')^{j+1}=(t-t')\beta^{2j}h_j$.
 If $t=t'=0$, omit the first term in \eqref{eq:functional}.
 
-\subsection{Why eight real directions suffice}
+\subsection{Why eight real directions suffice}\label{sec:4.1}
+\ReaderPlate{4}%
 
 The function $D$ has at most $n-1$ changes of sign after zero pieces
 are omitted. Include jumps at zero from padded entries. Its total
@@ -69,14 +72,15 @@ for a linear lower bound positive at both endpoints. At 4 omit the
 negative $C$ term and use $B<51/100$, $E<3/4$. Thus the four
 distinct positive roots give eight distinct real roots in $X$.
 
-\begin{lemma}\label{lem:rolle}
+\begin{lemma}[Real zeros of directional derivatives]\label{lem:rolle}\uses{sec:upper}
 For a binary form of degree $m\ge2$ with $m$ distinct real projective zeros, every nonzero directional derivative has $m-1$ distinct real projective zeros. In particular, for every nonzero product $Q$ of at most six real
 linear factors, allowing constants,
 \begin{equation}\label{eq:contraction}
             T(Q(Z)(X+YZ)^2)
 \end{equation}
 is indefinite.
-\end{lemma}
+\end{lemma}\uses{sec:4.1}
+\ReaderPlate{6}%
 \begin{proof}
 To see this apply six directional derivatives to $F$,
 using $(a,b)$ for a factor $a+bZ$ and $(1,0)$ for padding.
@@ -100,7 +104,8 @@ The form $T((X+YZ)^4)$ at $Y=1$ is
 $X^4-6AX^2+B(1-w)$. Since $9A^2>B$, the two roots in $X^2$
 are positive and distinct. Two derivatives suffice in that case.
 
-\subsection{Turn the sign changes into a positive quadratic}
+\subsection{Turn the sign changes into a positive quadratic}\label{sec:4.2}
+\ReaderPlate{5}%
 
 Choose one point $r_i$ between each successive pair of opposite
 sign runs, using the jump itself if needed. Set
@@ -125,7 +130,8 @@ normalized product has bounded coefficients, so \eqref{eq:functional} and \eqref
 When $\beta=0$ the same follows directly from \eqref{eq:functional}. No division by
 a vanishing step separation or noise gap has been used.
 
-\subsection{Read out the inverse modulus}
+\subsection{Read out the inverse modulus}\label{sec:4.3}
+\ReaderPlate{8}%
 
 If sorted coordinates differ by $\ell>0$ at index $i$, the interval
 between them has $|D|\ge1$ in its interior. Each switch point lies outside this open interval.
@@ -143,9 +149,9 @@ Then $H$ scales by $\rho$. The moment prefixes agree through $n+2$
 and differ at $n+3$ by a nonzero constant times $\rho^{n+3}$.
 Parameter distance scales by $\rho$, proving uniform sharpness on
 every relative neighborhood of zero. For comparison with zero
-itself each parameter is bounded by the first moment.
+itself each parameter is bounded by the first moment.\proves{thm:main}\uses{eq:projection, eq:functional, lem:rolle, eq:gap, eq:weighted, thm:fold, sec:2}
 
-\subsection{Scope of the method}
+\subsection{Scope of the method}\label{sec:4.4}
 
 The proof works verbatim for larger $n$ if the corresponding degree
 $n+1$ form has distinct real projective roots for every $\lambda$.

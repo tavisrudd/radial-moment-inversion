@@ -1,4 +1,5 @@
 \section{Two regular fits to the same moments}\label{sec:fold}
+\ReaderPartOf{thm:fold}%
 
 Fix the first $n+1$ transformed moments and vary the noise parameter $t$.
 We will make the next transformed moment turn around while the one after
@@ -6,7 +7,8 @@ it continues to move. The two sides of the turn then give distinct
 fits. To keep the argument inside the model, we also track the
 motion of every step.
 
-\subsection{Differentiating at fixed transformed moments}
+\subsection{Differentiating at fixed transformed moments}\label{sec:3.1}
+\ReaderPlate{2}%
 
 Work in the open chamber
 \[
@@ -50,7 +52,7 @@ nodes, subtraction gives
 These are pointwise identities. We choose the remainder anew at
 each point of the curve.
 
-\subsection{Making a turn with two short steps}
+\subsection{Making a turn with two short steps}\label{sec:3.2}
 
 First take $n=2$ and $(x_1,x_2)=(1,2)$. Then
 $\mathcal D_t(Q)=4-24t/11$ vanishes at $t_0=11/6$.
@@ -98,7 +100,7 @@ $\mathcal D_t(Q)$ the term with $\dot A$ vanishes at the base point.
 Hence \eqref{eq:fold-residuals} gives $\dot F=0$, $\ddot F\ne0$
 and $\dot J\ne0$ at a finite point for every $n\ge2$.
 
-\subsection{Opening the two branches}
+\subsection{Opening the two branches}\label{sec:3.3}
 
 Fix such a point and call its noise parameter $\tau$.
 Analyticity gives
@@ -123,5 +125,5 @@ At either point $\dot F\ne0$. The first $n+2$ observations thus
 have invertible Jacobian there, also in raw moments. Choose disjoint
 inverse neighborhoods and intersect their open images about the
 common data. Shrinking this intersection preserves the strict
-inequalities and the difference at order $n+3$. This proves
+inequalities and the difference at order $n+3$. This proves\proves{thm:fold}\uses{eq:projection, sec:2, eq:fold-functional, eq:fold-motion, eq:fold-residuals, eq:fold-branches}
 Theorem~\ref{thm:fold}.

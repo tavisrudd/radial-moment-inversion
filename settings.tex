@@ -1,4 +1,5 @@
 \section{A fixed set of bounded readings}\label{sec:settings}
+\ReaderPartOf{thm:settings}%
 
 To replace power moments by readings $R(z)=\E[z/(z+H)]$, compare
 two models in the given box. Throughout this section $2\le n\le7$
@@ -13,7 +14,7 @@ gives a remainder that can exceed the whole difference between nearby
 models. We will use the sign test again, this time to bound a
 difference of transforms.
 
-\subsection{What the expansion buys}
+\subsection{What the expansion buys}\label{sec:7.1}
 
 First suppose \eqref{eq:setting-expansion} holds. Retain the first
 $p$ moments, $0\le p<d$, and choose distinct positive
@@ -48,7 +49,7 @@ absolute value by $(\rho H/z)^d$. Thus every finite fixed list
 of settings gives differences $O(\rho^d)$, while the parameter
 distance is proportional to $\rho$.
 
-\subsection{From the sign test to smooth functions}
+\subsection{From the sign test to smooth functions}\label{sec:7.2}
 
 Order the models so $t\ge t'$. Use $D,I,Q,k,\beta,M,T$ from
 \eqref{eq:functional}, \eqref{eq:gap} and \eqref{eq:weighted},
@@ -57,14 +58,14 @@ $M=\prod_i(\beta+r_i)$ also at $\beta=0$, where terms involving
 $T$ are omitted. Take $[0,L]$ containing all the squared lengths
 and switch points.
 
-\begin{lemma}\label{lem:smooth-transfer}
+\begin{lemma}[Extension of the sign test to smooth functions]\label{lem:smooth-transfer}\uses{eq:functional, sec:upper, sec:4.2, sec:settings, sec:7.2}
 For $g\in C^{2\ell}[0,L]$ with Taylor polynomial $A$ of degree
 at most $\ell-1$ at zero,
 \[
  I(g)=2\Delta t\,T(A(\beta Z))+O(\delta\|g\|_{C^{2\ell}}).
 \]
 The bound is uniform in the switch points.
-\end{lemma}
+\end{lemma}\uses{eq:functional, eq:gap, eq:weighted}
 
 \begin{proof}
 Interpolate $g$ at zero twice and at the $k$ roots of $Q$,
@@ -97,7 +98,7 @@ $C\|g\|_{C^{2\ell}}$. Apply \eqref{eq:functional} to $P$ and use
 \eqref{eq:gap} to absorb $\Delta t\,\beta^2M$ into $O(\delta)$.
 \end{proof}
 
-\subsection{Cancellation in the logarithm}
+\subsection{Cancellation in the logarithm}\label{sec:7.3}
 
 The projection identity gives an entire function
 \[
@@ -143,7 +144,7 @@ $C\|h_\zeta\|_{C^{q+1}}\Delta t\,\beta^{2q}$.
 Since $2q\ge\ell$ and $M\ge\beta^k$, \eqref{eq:gap} bounds this
 by $C\delta\|h_\zeta\|_{C^{q+1}}$.
 
-\subsection{A contour avoiding zeros of the step factors}
+\subsection{A contour avoiding zeros of the step factors}\label{sec:7.4}
 
 Take $a$ so small that all factors involving $f$ stay within
 $1/2$ of one on $|\zeta|\le2a$. The required smooth norms there
@@ -188,7 +189,7 @@ two chosen logarithms the exponential has modulus at most the
 larger endpoint modulus. Integrating along this segment proves
 \eqref{eq:frequency-comparison}.
 
-\subsection{Returning to the readings}
+\subsection{Returning to the readings}\label{sec:7.5}
 
 For $q>0$ the Laplace transform satisfies
 \[

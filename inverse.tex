@@ -1,4 +1,5 @@
 \section{Reconstruction from one polynomial in the noise parameter}\label{sec:inverse}
+\ReaderPartOf{thm:list}%
 
 If we knew $t$ and the total squared step length $q=\sum_i x_i$,
 we could read off the step polynomial from the logarithm.
@@ -7,7 +8,7 @@ both unknowns. We first show that $q$ has only one possible value
 at each $t$. We then locate the possible values of $t$ by counting
 distinct roots.
 
-\begin{theorem}\label{thm:list}
+\begin{theorem}[Finite list of compatible parameters]\label{thm:list}\uses{sec:1, sec:2}
 Let $n\ge2$ and $d=n+3$. From the first $d$ moments one can form
 a nonzero univariate polynomial of degree at most $\binom d2$
 whose roots include every compatible $t>0$. Each $t\ge0$ admits
@@ -15,8 +16,9 @@ at most one compatible $\theta$. The full list of at most
 $1+\binom d2$ answers can be recovered by univariate root isolation
 and exact arithmetic and comparisons for rational data.
 \end{theorem}
+\ReaderPlate{9}%
 
-\subsection{The largest real root determines the sum of squared lengths}
+\subsection{The largest real root determines the sum of squared lengths}\label{sec:6.1}
 
 With the observations fixed, define $H_j(q,t)$ through degree $d$ by
 \[
@@ -42,7 +44,7 @@ the product by $\exp(-uz)$ through degree $d$. Every nonzero
 contribution at degree $d$ has sign $(-1)^d$ and the contribution
 from the constant term of the product is nonzero.
 
-\subsection{Why the multiplicity must change}
+\subsection{Why the multiplicity must change}\label{sec:6.2}
 
 For $t>0$ we claim that the functional in \eqref{eq:fold-functional}
 satisfies
@@ -95,7 +97,7 @@ $H_{r+2}$ and $H_{r+3}$ would vanish along the branch by repeated
 $q$ differentiation of $F$. Their $t$ derivatives would then
 both vanish at the point, contrary to \eqref{eq:inverse-pair}.
 
-\subsection{Detecting a drop in the number of roots}
+\subsection{Detecting a drop in the number of roots}\label{sec:6.3}
 
 An ordinary discriminant test would need separate justification
 if the discriminant vanished identically. Instead compute the Newton
@@ -132,7 +134,7 @@ to $\partial_q^{e-1}F$. We have just excluded this persistence
 at a compatible $t>0$. Consequently $D_h$ vanishes at every
 such $t$.
 
-\subsection{Testing the candidates}
+\subsection{Testing the candidates}\label{sec:6.4}
 
 Isolate the positive real roots of $D_h$ and add $t=0$ separately.
 This last case includes isotropic noise of any variance.
@@ -152,7 +154,7 @@ The product identity ensures every compatible list survives.
 The final check ensures every survivor is compatible. With
 rational input all the polynomial operations and root tests
 can be performed in successive real algebraic extensions.
-This proves Theorem~\ref{thm:list}. For $2\le n\le7$ at most one
+This proves Theorem~\ref{thm:list}. For $2\le n\le7$ at most one\proves{thm:list}\uses{eq:projection, eq:fold-functional, eq:scales, sec:5.1, eq:inverse-pair, lem:rolle, sec:2}
 list survives by Theorem~\ref{thm:main}. The bound counts candidates
 only. The high multiplicity of the desired root makes direct
 floating point root finding delicate.

@@ -1,5 +1,6 @@
 \section{A logarithmic overhead for longer walks}\label{sec:long}
-\begin{theorem}\label{thm:uniform}
+\ReaderPartOf{thm:uniform}%
+\begin{theorem}[Sufficient number of moments for any number of steps]\label{thm:uniform}\uses{sec:1}
 Put $N=n+1$ and choose the least
 nonnegative integer $K$ satisfying $4^K\ge N+1$. Then the first
 \[
@@ -8,12 +9,13 @@ nonnegative integer $K$ satisfying $4^K\ge N+1$. Then the first
 moments suffice for every $n\ge2$. On bounded boxes the inverse
 is uniformly H\"older with the reciprocal of this count as exponent.
 \end{theorem}
+\ReaderPlate{9}%
 One may always use the shorter of this prefix and the odd-moment
 prefix through $2n+1$ for identification. For $n\le7$ use the
 sharper proof in Section~\ref{sec:upper}. The overhead over the necessary
 $n+3$ is logarithmic. No optimality of $K$ is asserted.
 
-\subsection{A dominant positive scale with a small remainder}
+\subsection{A dominant positive scale with a small remainder}\label{sec:5.1}
 
 We need a representation of the positive recursion coefficients
 $a_l$ from the projection formula. This step uses only finite polynomials and a
@@ -64,7 +66,7 @@ subsequence limit. Inequality \eqref{eq:scales} follows from the two initial
 bounds and geometric decay. No exchange of two infinite limits
 or assertion about a limiting enumeration is needed.
 
-\subsection{Alternating signs on a semicircle}
+\subsection{Alternating signs on a semicircle}\label{sec:5.2}
 
 Assume $t>t'\ge0$. Put $b=\sqrt{t/\alpha}$ and $r=\sqrt{t'/t}$.
 Define $U$ by its moments, with odd moments zero and
@@ -109,7 +111,7 @@ strictly smaller, uniformly even in the limit $r=1$. The $N$
 successive intervals therefore give $N$ distinct real projective
 zeros of the form for $U/W$.
 
-\subsection{Return to the data}
+\subsection{Return to the data}\label{sec:5.3}
 
 For polynomials $P$ of degree at most $n+1$, subtraction of the log
 coefficients gives
@@ -137,7 +139,7 @@ If $t=t'$ this last inequality follows directly by subtraction.
 The same middle-half estimate as before gives the bound on sorted
 squared lengths. Since $W\ge(1-r)/(2K+2)$ and $M_b\ge b^k$,
 the estimate also bounds $(\sqrt t-\sqrt{t'})^{2K+k+4}$
-by a constant times $\delta$. The first moment again handles $s$.
+by a constant times $\delta$. The first moment again handles $s$.\proves{thm:uniform}\uses{eq:projection, eq:scales, eq:leading, eq:shifted, lem:rolle, sec:upper, sec:2}
 
 For completeness the odd-moment test uses $I(z^{2j+1})=0$
 for $0\le j\le n-1$ when the prefixes agree through $2n+1$.
