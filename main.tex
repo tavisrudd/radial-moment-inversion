@@ -36,7 +36,9 @@ On these boxes the minimax expected parameter error from $N$
 independent squared distances has order $N^{-1/(2(n+3))}$.
 For every $n\ge2$ a univariate algorithm lists all candidates
 from $n+3$ moments. A prefix of $n+O(\log n)$ moments suffices
-for uniqueness.
+for uniqueness, and there is a uniform window length $W(n)$ such that
+any $W(n)$ consecutive moments starting at any order $b\ge1$ uniquely
+determine the parameters.
 \end{abstract}
 
 \section{Recovering a walk from its radius}\label{sec:1}
@@ -137,7 +139,9 @@ and exact reconstruction. Section~\ref{sec:settings} returns to
 the sharp range. The same bounds
 control the error in replacing moments by bounded readings.
 Finally, a Gaussian perturbation of the two fits gives a statistical
-lower bound even when the observer sees every individual squared distance.
+lower bound even when the observer sees every individual squared distance,
+and Section~\ref{sec:windows} extends uniqueness from prefixes to
+arbitrary shifted windows of consecutive moments.
 
 \input{coordinates}
 \input{fold}
@@ -147,6 +151,7 @@ lower bound even when the observer sees every individual squared distance.
 \input{settings}
 \input{adaptive}
 \input{sampling}
+\input{windows}
 \input{disclosure}
 \input{radial-refs}
 \end{document}

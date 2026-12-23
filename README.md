@@ -25,7 +25,9 @@ On these boxes the minimax expected parameter error from $N$
 independent squared distances has order $N^{-1/(2(n+3))}$.
 For every $n\ge 2$ a univariate algorithm lists all candidates
 from $n+3$ moments. A prefix of $n+O(\log n)$ moments suffices
-for uniqueness.
+for uniqueness, and there is a uniform window length $W(n)$ such that
+any $W(n)$ consecutive moments starting at any order $b\ge 1$ uniquely
+determine the parameters.
 
 ## Visual companion
 
